@@ -13,11 +13,51 @@
 
 ---
 
+## 🆕 Built in the last 2 weeks
+
+![New](https://img.shields.io/badge/NEW-Nov%2018%20→%20Dec%202%2C%202026-brightgreen) 14 projects, each with tests, docs and architecture diagrams.
+
+**🎙️ Voice AI & data infrastructure**
+
+| Project | What it is |
+| ------- | ---------- |
+| 🆕 **[VoiceFlow](https://github.com/anushav-20/voiceflow)** | AI voice agent platform: real-time WebSocket voice (ElevenLabs + OpenAI), usage billing with Stripe, analytics, admin console. FastAPI, Next.js, Celery, Kubernetes |
+| 🆕 **[AudioForge](https://github.com/anushav-20/audioforge)** | Audio dataset processing pipeline: resumable uploads, corrupt/duplicate/low-quality detection, checkpointed Celery workers, versioned datasets. FastAPI, Kafka, S3, FFmpeg |
+| **[ragpipe](https://github.com/anushav-20/RAG--pipeline)** | Hybrid-search RAG pipeline with reranking, cited answers and an evaluation harness |
+
+**🧠 AI / ML research**
+
+| Project | What it is |
+| ------- | ---------- |
+| **[AlignForge](https://github.com/anushav-20/alignforge)** | LLM alignment lab: SFT, LoRA, DPO and PPO from scratch, plus safety evaluation and interpretability |
+| **[NeuroLens](https://github.com/anushav-20/neurolens)** | Explainability and reliability toolkit for image, text and tabular models, with a dashboard |
+| **[TabulaMind](https://github.com/anushav-20/tabulamind)** | Small tabular foundation model that predicts from a few labelled rows with no gradient step |
+
+**💼 Sales & revenue backends**
+
+| Project | What it is |
+| ------- | ---------- |
+| **[RevenueOS](https://github.com/anushav-20/revenueos)** | Unified revenue data infrastructure: connectors, webhooks, one reliable database |
+| **[DealPilot](https://github.com/anushav-20/dealpilot)** | Multi-agent AI sales operations system with human approval |
+| **[SignalHunter](https://github.com/anushav-20/signalhunter)** | Real-time buying-intent detection engine |
+| **[NexusIQ](https://github.com/anushav-20/nexusiq)** | Go-to-market intelligence: ranked accounts to contact, and why |
+
+**🌍 Climate & policy platforms**
+
+| Project | What it is |
+| ------- | ---------- |
+| **[PolicyTrack](https://github.com/anushav-20/PolicyTrack)** | Multi-tenant climate bill monitoring with watchlists and notifications |
+| **[CivicPulse](https://github.com/anushav-20/CivicPulse)** | Legislative data explorer with an interactive district map |
+| **[TerraGrid](https://github.com/anushav-20/TerraGrid)** | Climate and infrastructure intelligence platform with an AI data assistant |
+| **[FieldLens](https://github.com/anushav-20/FieldLens)** | Mobile-first offline PWA for policy staff |
+
+---
+
 ## 🙋‍♀️ About me
 
 I build full-stack web applications end to end: backend APIs, database design and React frontends. I like combining that with applied AI/ML where it solves a real problem, not just for the sake of it.
 
-- 🔭 Recently built **[FlowDesk](https://github.com/anushav-20/flowdesk)**, a full-stack team productivity platform (React, Node.js, PostgreSQL)
+- 🔭 Just shipped **[VoiceFlow](https://github.com/anushav-20/voiceflow)** (AI voice agents) and **[AudioForge](https://github.com/anushav-20/audioforge)** (audio dataset pipeline). Earlier: **[FlowDesk](https://github.com/anushav-20/flowdesk)**, a full-stack team productivity platform (React, Node.js, PostgreSQL)
 - 🌱 Focus areas: clean architecture, REST API design, testing and deployment
 - 📫 Reach me at **anushavv61@gmail.com**
 
